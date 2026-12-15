@@ -1,0 +1,20 @@
+{
+  "command": "node",
+  "args": [
+    "server.mjs"
+  ],
+  "display_name": "AI Trust Bottle",
+  "description": "Top-right floating liquid-glass water bottle widget for tracking AI reliability in real workflows with one-click reward/penalty scoring and 3-streak celebrations.",
+  "has_web_ui": true,
+  "restart_policy": "always",
+  "ui_config": {
+    "display_name": "AI Trust Bottle",
+    "views": [
+      {
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "path": "/",
+        "title": "AI Trust Bottle"
+      }
+    ]
+  }
+}

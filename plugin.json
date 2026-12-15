@@ -1,0 +1,11 @@
+{
+  "name": "ai-trust-bottle",
+  "displayName": "AI Trust Bottle",
+  "version": "1.0.0",
+  "description": "A floating liquid-glass water bottle widget in the top-right corner of Antigravity that tracks your real-world trust in AI through one-click reward/penalty events, 3-streak celebration effects, scroll-wheel tuning, and an undoable trust ledger.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/ai-trust-bottle 打开 AI 信任度水瓶控制台",
+    "/ai-trust-bottle 复位右上角水瓶挂件位置"
+  ]
+}
